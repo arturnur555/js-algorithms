@@ -1,17 +1,10 @@
- /**
+/**
  * Возвращает количество элементов в массиве.
- * Считает циклом до первого undefined (не использует .length).
+ * Считает циклом (не использует .length).
  * НЕ мутирует исходный массив.
- *
  * @param {Array} arr — массив элементов
  * @returns {number} — количество элементов
  * @throws {TypeError} — если arr не массив
- *
- * @example
- *   len([1, 2, 3]);        // 3
- *   len([]);               // 0
- *   len(['a', 'b']);       // 2
- *   len([1, 'two', true]); // 3
  */
 export function len(arr) {
     if (!Array.isArray(arr)) {
@@ -20,7 +13,9 @@ export function len(arr) {
 
     let count = 0;
     for (const i in arr) {
-        count++;
+        if (Object.prototype.hasOwnProperty.call(arr, i)) {
+            count++;
+        }
     }
     return count;
 }
