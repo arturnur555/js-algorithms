@@ -19,12 +19,8 @@ export function keys(obj) {
     for (const key in obj) {
         console.log('key:', key, 'typeof:', typeof key);
         if (Object.prototype.hasOwnProperty.call(obj, key)) {
-            console.log('→ push:', key);
             push(result, key);
-            console.log('result after push:', result);
         }
     }
-
-    console.log('final result:', result);
     return result;
 }
