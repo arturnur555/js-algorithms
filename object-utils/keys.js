@@ -2,6 +2,7 @@ import { push } from '../array-utils/push.js';
 /**
  * Возвращает массив собственных ключей объекта.
  * ИММУТАБЕЛЬНАЯ — объект не меняется.
+ * Использует hasOwnProperty для фильтрации унаследованных свойств.
  * @param {Object} obj — объект
  * @returns {Array<string>} — массив ключей
  * @throws {TypeError} — если obj не объект или null
