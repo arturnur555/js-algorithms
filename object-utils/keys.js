@@ -18,7 +18,6 @@ export function keys(obj) {
     const result = [];
 
     for (const key in obj) {
-        console.log('key:', key, 'typeof:', typeof key);
         if (Object.prototype.hasOwnProperty.call(obj, key)) {
             push(result, key);
         }
